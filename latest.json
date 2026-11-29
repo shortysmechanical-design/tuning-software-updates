@@ -1,0 +1,11 @@
+{
+  "version": "0.1.20",
+  "notes": "Solutions tab: checklist layout with switches",
+  "pub_date": "2026-11-29T11:58:36Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa1pVUGcrQno3V1Z5U2RVR0RFTDUydGFYSXFiZFJMWWhnMXBTWW5NdFp6S3dQYUJLSndWWFdKNUZUNDV3Sm9SL3dxdnBmeE1zOHUySGp4bkV2MTNDbHZlRVNmMmYydUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUzNTE2CWZpbGU6RWN1TG9naWNfMC4xLjIwX3g2NC1zZXR1cC5leGUKRG1XM25wWS85YWJDSTVmcUc4cDJobnNRMko1dTVJUzJvd3VqVWtxbzdNZjJURVFEb1daNlNCeDBkcXJsWkRqd2YxbmNlM2pORnRwSlR3amtYLzZnQnc9PQo=",
+      "url": "https://raw.githubusercontent.com/shortysmechanical-design/tuning-software-updates/main/EcuLogic_0.1.20_x64-setup.exe"
+    }
+  }
+}
